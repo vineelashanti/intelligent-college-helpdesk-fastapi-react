@@ -1,0 +1,213 @@
+
+[
+  {
+    "id": 1,
+    "query": "How do I enroll in this college?",
+    "expected_category": "Admissions",
+    "expected_supported": true,
+    "query_type": "paraphrase"
+  },
+  {
+    "id": 2,
+    "query": "Which documents are needed when applying for admission?",
+    "expected_category": "Admissions",
+    "expected_supported": true,
+    "query_type": "paraphrase"
+  },
+  {
+    "id": 3,
+    "query": "How can I submit my admission application?",
+    "expected_category": "Admissions",
+    "expected_supported": true,
+    "query_type": "normal"
+  },
+  {
+    "id": 4,
+    "query": "How to applly for admision?",
+    "expected_category": "Admissions",
+    "expected_supported": true,
+    "query_type": "spelling_error"
+  },
+  {
+    "id": 5,
+    "query": "Where can I find information about my course syllabus?",
+    "expected_category": "Academics",
+    "expected_supported": true,
+    "query_type": "paraphrase"
+  },
+  {
+    "id": 6,
+    "query": "How can I check my class timetable?",
+    "expected_category": "Academics",
+    "expected_supported": true,
+    "query_type": "normal"
+  },
+  {
+    "id": 7,
+    "query": "Who should I contact regarding academic subjects?",
+    "expected_category": "Academics",
+    "expected_supported": true,
+    "query_type": "paraphrase"
+  },
+  {
+    "id": 8,
+    "query": "Where can I get academik information?",
+    "expected_category": "Academics",
+    "expected_supported": true,
+    "query_type": "spelling_error"
+  },
+  {
+    "id": 9,
+    "query": "What companies offer campus placement opportunities?",
+    "expected_category": "Placements",
+    "expected_supported": true,
+    "query_type": "paraphrase"
+  },
+  {
+    "id": 10,
+    "query": "Does the college provide placement training?",
+    "expected_category": "Placements",
+    "expected_supported": true,
+    "query_type": "normal"
+  },
+  {
+    "id": 11,
+    "query": "How can I prepare for campus recruitment?",
+    "expected_category": "Placements",
+    "expected_supported": true,
+    "query_type": "paraphrase"
+  },
+  {
+    "id": 12,
+    "query": "What are the placment oppertunities?",
+    "expected_category": "Placements",
+    "expected_supported": true,
+    "query_type": "spelling_error"
+  },
+  {
+    "id": 13,
+    "query": "How can I apply for a student scholarship?",
+    "expected_category": "Scholarships",
+    "expected_supported": true,
+    "query_type": "paraphrase"
+  },
+  {
+    "id": 14,
+    "query": "Where can I find scholarship eligibility details?",
+    "expected_category": "Scholarships",
+    "expected_supported": true,
+    "query_type": "normal"
+  },
+  {
+    "id": 15,
+    "query": "What documents are required for financial assistance?",
+    "expected_category": "Scholarships",
+    "expected_supported": true,
+    "query_type": "paraphrase"
+  },
+  {
+    "id": 16,
+    "query": "How to applly for scholership?",
+    "expected_category": "Scholarships",
+    "expected_supported": true,
+    "query_type": "spelling_error"
+  },
+  {
+    "id": 17,
+    "query": "Where can I download my examination hall ticket?",
+    "expected_category": "Examinations",
+    "expected_supported": true,
+    "query_type": "paraphrase"
+  },
+  {
+    "id": 18,
+    "query": "When will the examination timetable be available?",
+    "expected_category": "Examinations",
+    "expected_supported": true,
+    "query_type": "normal"
+  },
+  {
+    "id": 19,
+    "query": "How can I check my exam results?",
+    "expected_category": "Examinations",
+    "expected_supported": true,
+    "query_type": "paraphrase"
+  },
+  {
+    "id": 20,
+    "query": "How do I get my exam hall tiket?",
+    "expected_category": "Examinations",
+    "expected_supported": true,
+    "query_type": "spelling_error"
+  },
+  {
+    "id": 21,
+    "query": "Does the college provide accommodation for students?",
+    "expected_category": "Campus Facilities",
+    "expected_supported": true,
+    "query_type": "paraphrase"
+  },
+  {
+    "id": 22,
+    "query": "What facilities are available in the college library?",
+    "expected_category": "Campus Facilities",
+    "expected_supported": true,
+    "query_type": "normal"
+  },
+  {
+    "id": 23,
+    "query": "Is transportation available for students?",
+    "expected_category": "Campus Facilities",
+    "expected_supported": true,
+    "query_type": "paraphrase"
+  },
+  {
+    "id": 24,
+    "query": "What campus facilites are provided?",
+    "expected_category": "Campus Facilities",
+    "expected_supported": true,
+    "query_type": "spelling_error"
+  },
+  {
+    "id": 25,
+    "query": "Can you tell me everything about the college?",
+    "expected_category": null,
+    "expected_supported": false,
+    "query_type": "ambiguous"
+  },
+  {
+    "id": 26,
+    "query": "I need some help. What should I do?",
+    "expected_category": null,
+    "expected_supported": false,
+    "query_type": "ambiguous"
+  },
+  {
+    "id": 27,
+    "query": "Can you explain that information to me?",
+    "expected_category": null,
+    "expected_supported": false,
+    "query_type": "ambiguous"
+  },
+  {
+    "id": 28,
+    "query": "Can you book a flight ticket for me?",
+    "expected_category": null,
+    "expected_supported": false,
+    "query_type": "out_of_scope"
+  },
+  {
+    "id": 29,
+    "query": "What is the weather forecast for tomorrow?",
+    "expected_category": null,
+    "expected_supported": false,
+    "query_type": "out_of_scope"
+  },
+  {
+    "id": 30,
+    "query": "Can you order food and deliver it to my home?",
+    "expected_category": null,
+    "expected_supported": false,
+    "query_type": "out_of_scope"
+  }
+]

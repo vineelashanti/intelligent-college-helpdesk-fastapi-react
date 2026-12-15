@@ -1,0 +1,31 @@
+test_id,query,query_type,expected_supported,actual_supported,expected_category,actual_category,similarity_score,matched_question,decision_correct,category_correct
+1,How do I enroll in this college?,paraphrase,True,True,Admissions,Admissions,0.6245,How can I apply for admission?,True,True
+2,Which documents are needed when applying for admission?,paraphrase,True,True,Admissions,Admissions,0.678,What documents are required for admission?,True,True
+3,How can I submit my admission application?,normal,True,True,Admissions,Admissions,0.4831,Is there an application fee?,True,True
+4,How to applly for admision?,spelling_error,True,True,Admissions,Admissions,0.9702,How can I apply for admission?,True,True
+5,Where can I find information about my course syllabus?,paraphrase,True,True,Academics,Academics,0.7373,How can I download the academic syllabus?,True,True
+6,How can I check my class timetable?,normal,True,True,Academics,Academics,0.7106,How can I get my academic timetable?,True,True
+7,Who should I contact regarding academic subjects?,paraphrase,True,True,Academics,Academics,0.3066,How can I get my academic timetable?,True,True
+8,Where can I get academik information?,spelling_error,True,True,Academics,Academics,0.5214,How can I get my academic timetable?,True,True
+9,What companies offer campus placement opportunities?,paraphrase,True,True,Placements,Placements,0.3609,Which companies recruit students from the college?,True,True
+10,Does the college provide placement training?,normal,True,True,Placements,Placements,0.6347,Does the college provide placement assistance?,True,True
+11,How can I prepare for campus recruitment?,paraphrase,True,True,Placements,Placements,0.5529,How can I prepare for campus interviews?,True,True
+12,What are the placment oppertunities?,spelling_error,True,True,Placements,Placements,0.4289,Does the college provide internship opportunities?,True,True
+13,How can I apply for a student scholarship?,paraphrase,True,True,Scholarships,Scholarships,0.6112,How can I apply for a scholarship?,True,True
+14,Where can I find scholarship eligibility details?,normal,True,True,Scholarships,Scholarships,0.5879,Who is eligible for scholarships?,True,True
+15,What documents are required for financial assistance?,paraphrase,True,True,Scholarships,Scholarships,0.5879,What documents are required for scholarships?,True,True
+16,How to applly for scholership?,spelling_error,True,True,Scholarships,Scholarships,0.968,How can I apply for a scholarship?,True,True
+17,Where can I download my examination hall ticket?,paraphrase,True,True,Examinations,Examinations,0.7435,How can I download my hall ticket?,True,True
+18,When will the examination timetable be available?,normal,True,True,Examinations,Examinations,0.6993,How can I check the examination timetable?,True,True
+19,How can I check my exam results?,paraphrase,True,True,Examinations,Examinations,0.6496,How can I check my examination results?,True,True
+20,How do I get my exam hall tiket?,spelling_error,True,True,Examinations,Examinations,0.6915,What should I do if I lose my hall ticket?,True,True
+21,Does the college provide accommodation for students?,paraphrase,True,True,Campus Facilities,Campus Facilities,0.3959,Is hostel accommodation available?,True,True
+22,What facilities are available in the college library?,normal,True,True,Campus Facilities,Campus Facilities,0.7243,Does the college have a library?,True,True
+23,Is transportation available for students?,paraphrase,True,True,Campus Facilities,Campus Facilities,1.0,Is transportation available for students?,True,True
+24,What campus facilites are provided?,spelling_error,True,True,Campus Facilities,Campus Facilities,0.7167,Are sports facilities available?,True,True
+25,Can you tell me everything about the college?,ambiguous,False,False,,,0.0,,True,False
+26,I need some help. What should I do?,ambiguous,False,False,,,0.0,,True,False
+27,Can you explain that information to me?,ambiguous,False,False,,,0.0,,True,False
+28,Can you book a flight ticket for me?,out_of_scope,False,False,,,0.0,,True,False
+29,What is the weather forecast for tomorrow?,out_of_scope,False,False,,,0.0,,True,False
+30,Can you order food and deliver it to my home?,out_of_scope,False,False,,,0.0,,True,False
