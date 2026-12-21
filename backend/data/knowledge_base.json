@@ -1,0 +1,429 @@
+
+[
+  {
+    "id": 1,
+    "category": "Admissions",
+    "question": "How can I apply for admission?",
+    "variations": ["What is the admission process?", "How do I join the college?", "How can I get enrolled?","How can I enroll as a student in the college?",
+                      "What is the process for enrolling in the college?"],
+    "answer": "Students can apply through the official college admission process. Check the admission notification and submit the application with the required documents."
+  },
+  {
+    "id": 2,
+    "category": "Admissions",
+    "question": "What documents are required for admission?",
+    "variations": ["Which certificates should I submit?", "What documents are needed to join?", "What paperwork is required for enrollment?"],
+    "answer": "Commonly required documents include academic marksheets, transfer certificate, identity proof, photographs and other documents specified in the official admission notification."
+  },
+  {
+    "id": 3,
+    "category": "Admissions",
+    "question": "What are the eligibility criteria for admission?",
+    "variations": ["Who is eligible to apply?", "What qualifications are needed for admission?", "Can I apply with my academic qualifications?"],
+    "answer": "Admission eligibility depends on the selected course and applicable admission rules. Students should check the official course eligibility requirements before applying."
+  },
+  {
+    "id": 4,
+    "category": "Admissions",
+    "question": "Is there an application fee?",
+    "variations": ["Do I need to pay to apply?", "How much is the admission application charge?", "Is registration free?"],
+    "answer": "An application fee may apply depending on the admission process. Refer to the official admission notification for the current fee and payment instructions."
+  },
+  {
+    "id": 5,
+    "category": "Admissions",
+    "question": "How can I check my admission status?",
+    "variations": ["How do I know whether I am selected?", "Where can I see my admission result?", "How can I track my application?"],
+    "answer": "Students can check their application status through the official admission portal or contact the college admission office using their application details."
+  },
+  {
+    "id": 6,
+    "category": "Admissions",
+    "question": "Can I change my course after admission?",
+    "variations": ["Is course transfer allowed?", "Can I switch my branch?", "How do I change my selected course?"],
+    "answer": "Course or branch changes depend on institutional rules, seat availability and eligibility. Contact the academic or admission office to understand the applicable procedure."
+  },
+  {
+    "id": 7,
+    "category": "Admissions",
+    "question": "When does the admission process start?",
+    "variations": ["What is the admission starting date?", "When can I apply for college?", "Has the admission registration started?"],
+    "answer": "Admission dates vary by academic year and course. Check the latest official admission notification for application opening and closing dates."
+  },
+  {
+    "id": 8,
+    "category": "Admissions",
+    "question": "Is direct admission available?",
+    "variations": ["Can I get admission directly?", "Is there an admission without counselling?", "Can I join without an entrance process?"],
+    "answer": "Direct admission availability depends on the course and applicable admission regulations. Contact the admission office to confirm the permitted admission routes."
+  },
+  {
+    "id": 9,
+    "category": "Admissions",
+    "question": "How can I contact the admission office?",
+    "variations": ["Where can I ask admission questions?", "Who handles college admissions?", "How do I reach the admission department?"],
+    "answer": "Students can contact the college admission office through the phone number, email address or contact details published on the official college website."
+  },
+  {
+    "id": 10,
+    "category": "Admissions",
+    "question": "Can I cancel my admission?",
+    "variations": ["How do I withdraw my admission?", "Can I leave the college after joining?", "What is the admission cancellation procedure?"],
+    "answer": "Students should submit an admission cancellation request to the concerned college office. Refund eligibility and processing depend on the applicable institutional and regulatory policies."
+  },
+
+  {
+    "id": 11,
+    "category": "Academics",
+    "question": "What courses are offered by the college?",
+    "variations": ["Which programs can I study?", "What degrees are available?", "Tell me about the college courses."],
+    "answer": "The courses offered depend on the institution. Refer to the official academic prospectus or department pages for the current list of programs."
+  },
+  {
+    "id": 12,
+    "category": "Academics",
+    "question": "How can I download the academic syllabus?",
+    "variations": ["Where can I find my course syllabus?", "How do I get the subject syllabus?", "Is the syllabus available online?"],
+    "answer": "Students can check the academic section or their department page on the official college website to access the latest syllabus."
+  },
+  {
+    "id": 13,
+    "category": "Academics",
+    "question": "What are the college working hours?",
+    "variations": ["When do classes start and finish?", "What is the daily college timing?", "Tell me the academic hours."],
+    "answer": "College working hours and class schedules depend on the institution and department. Students should refer to their official timetable."
+  },
+  {
+    "id": 14,
+    "category": "Academics",
+    "question": "How can I contact my faculty member?",
+    "variations": ["How do I reach my professor?", "Where can I find teacher contact details?", "How can I communicate with lecturers?"],
+    "answer": "Students can contact faculty members through their department office, official institutional email or the communication channels provided by the college."
+  },
+  {
+    "id": 15,
+    "category": "Academics",
+    "question": "Is attendance compulsory?",
+    "variations": ["Do I need to attend every class?", "What is the attendance requirement?", "Are students required to maintain attendance?"],
+    "answer": "Students are expected to follow the attendance requirements prescribed by their institution and applicable academic regulations. Refer to the official attendance policy."
+  },
+  {
+    "id": 16,
+    "category": "Academics",
+    "question": "How can I get my academic timetable?",
+    "variations": ["Where is the class schedule available?", "How do I check my timetable?", "When are my classes scheduled?"],
+    "answer": "Students can obtain their academic timetable through the department notice board, student portal or official academic communication channels."
+  },
+  {
+    "id": 17,
+    "category": "Academics",
+    "question": "Are laboratory facilities available?",
+    "variations": ["Does the college have computer labs?", "Can students use practical laboratories?", "What lab facilities are provided?"],
+    "answer": "Laboratory availability depends on the courses and departments offered. Contact the relevant department for information about its practical facilities."
+  },
+  {
+    "id": 18,
+    "category": "Academics",
+    "question": "How can I get study materials?",
+    "variations": ["Where can I find learning resources?", "How do I download class notes?", "Are study materials available to students?"],
+    "answer": "Students can obtain learning materials through their faculty members, department resources or the official student learning portal, if available."
+  },
+  {
+    "id": 19,
+    "category": "Academics",
+    "question": "Can I access online classes?",
+    "variations": ["Are virtual classes available?", "How do I attend online lectures?", "Does the college provide online learning?"],
+    "answer": "Online class availability depends on the institution and course schedule. Students should check the official learning platform or contact their department."
+  },
+  {
+    "id": 20,
+    "category": "Academics",
+    "question": "How can I get my academic transcript?",
+    "variations": ["Where can I request my marks transcript?", "How do I obtain my academic record?", "Can I get a copy of my marksheets?"],
+    "answer": "Students can request academic transcripts or records from the examination or academic office by following the institution's application procedure."
+  },
+
+  {
+    "id": 21,
+    "category": "Placements",
+    "question": "Does the college provide placement assistance?",
+    "variations": ["Are placement services available?", "Does the college help students find jobs?", "Is there a placement department?"],
+    "answer": "Students should contact the college placement or training and placement cell to learn about available placement assistance, recruitment activities and eligibility requirements."
+  },
+  {
+    "id": 22,
+    "category": "Placements",
+    "question": "Which companies recruit students from the college?",
+    "variations": ["What companies visit for campus placements?", "Which organizations hire graduates?", "Tell me about campus recruiters."],
+    "answer": "Recruiting companies vary by academic year and placement cycle. Refer to official placement reports or contact the placement cell for verified recruiter information."
+  },
+  {
+    "id": 23,
+    "category": "Placements",
+    "question": "How can I register for campus placements?",
+    "variations": ["How do I enroll for placement drives?", "Where can I sign up for recruitment?", "What is the campus placement registration process?"],
+    "answer": "Students should register through the placement cell or the official placement portal and follow the instructions and deadlines announced for each recruitment drive."
+  },
+  {
+    "id": 24,
+    "category": "Placements",
+    "question": "What are the eligibility criteria for placements?",
+    "variations": ["Who can participate in campus recruitment?", "What CGPA is required for placements?", "Can every student attend placement drives?"],
+    "answer": "Placement eligibility depends on the recruiting company and the specific job requirements. Check the eligibility criteria published for each recruitment drive."
+  },
+  {
+    "id": 25,
+    "category": "Placements",
+    "question": "Does the college provide internship opportunities?",
+    "variations": ["Can students get internships through college?", "Are internship drives conducted?", "How can I find internships?"],
+    "answer": "Students can contact the placement cell or their department to learn about internship opportunities, company collaborations and internship application procedures."
+  },
+  {
+    "id": 26,
+    "category": "Placements",
+    "question": "Does the college conduct placement training?",
+    "variations": ["Are students trained for interviews?", "Is there aptitude and communication training?", "Can I get interview preparation support?"],
+    "answer": "Students should contact the placement cell to check the availability of aptitude, technical, communication and interview preparation programs."
+  },
+  {
+    "id": 27,
+    "category": "Placements",
+    "question": "How can I prepare for campus interviews?",
+    "variations": ["What should I study for placements?", "How do I prepare for recruitment interviews?", "Give me campus interview preparation guidance."],
+    "answer": "Students should prepare programming fundamentals, data structures, problem-solving, technical subjects, communication skills and common interview topics relevant to their target roles."
+  },
+  {
+    "id": 28,
+    "category": "Placements",
+    "question": "Where can I find placement notifications?",
+    "variations": ["How do I know about upcoming placement drives?", "Where are job openings announced?", "How can I receive recruitment updates?"],
+    "answer": "Placement notifications are generally shared through the placement cell, student portal, institutional email or official notice boards."
+  },
+  {
+    "id": 29,
+    "category": "Placements",
+    "question": "Can students apply for off-campus jobs?",
+    "variations": ["Can I search for jobs outside college placements?", "Are off-campus applications allowed?", "Can students independently apply to companies?"],
+    "answer": "Students can explore external job opportunities subject to their institution's placement policy. They should check any applicable restrictions with the placement cell."
+  },
+  {
+    "id": 30,
+    "category": "Placements",
+    "question": "How can I contact the placement officer?",
+    "variations": ["Who is responsible for placements?", "Where can I ask placement-related questions?", "How do I reach the training and placement cell?"],
+    "answer": "Students can obtain placement officer contact details from the official college website, placement cell or their department office."
+  },
+
+  {
+    "id": 31,
+    "category": "Scholarships",
+    "question": "Are scholarships available for students?",
+    "variations": ["Can students receive financial assistance?", "Does the college offer scholarships?", "What scholarship opportunities are available?"],
+    "answer": "Scholarship opportunities may be available through government schemes, institutional programs or external organizations. Students should verify eligibility and availability with the scholarship office."
+  },
+  {
+    "id": 32,
+    "category": "Scholarships",
+    "question": "How can I apply for a scholarship?",
+    "variations": ["What is the scholarship application process?", "How do I register for financial aid?", "Where can I submit my scholarship application?"],
+    "answer": "Students should identify an eligible scholarship scheme, review its official guidelines, prepare the required documents and submit the application through the prescribed portal or office."
+  },
+  {
+    "id": 33,
+    "category": "Scholarships",
+    "question": "What documents are required for scholarships?",
+    "variations": ["Which certificates are needed for financial aid?", "What paperwork is required for scholarship registration?", "What should I upload for a scholarship application?"],
+    "answer": "Commonly requested documents may include academic marksheets, identity proof, bank details, income certificate, caste certificate where applicable and other scheme-specific documents."
+  },
+  {
+    "id": 34,
+    "category": "Scholarships",
+    "question": "Who is eligible for scholarships?",
+    "variations": ["What are the scholarship eligibility rules?", "Can I qualify for financial assistance?", "Which students can apply for scholarships?"],
+    "answer": "Eligibility depends on the scholarship scheme and may involve academic performance, family income, category, course and other prescribed conditions."
+  },
+  {
+    "id": 35,
+    "category": "Scholarships",
+    "question": "How can I check my scholarship application status?",
+    "variations": ["Has my scholarship been approved?", "Where can I track my scholarship?", "How do I check my financial aid status?"],
+    "answer": "Students can check application status through the official scholarship portal or contact the scholarship office with their application reference details."
+  },
+  {
+    "id": 36,
+    "category": "Scholarships",
+    "question": "When will scholarship money be credited?",
+    "variations": ["What is the scholarship payment date?", "When will I receive my scholarship amount?", "How long does scholarship payment take?"],
+    "answer": "Scholarship payment timelines vary by scheme and verification process. Check the official portal for payment updates or contact the responsible scholarship authority."
+  },
+  {
+    "id": 37,
+    "category": "Scholarships",
+    "question": "Can I apply for multiple scholarships?",
+    "variations": ["Is it possible to receive more than one scholarship?", "Can I register for two financial aid schemes?", "Am I allowed to apply for different scholarships?"],
+    "answer": "Permission to apply for or receive multiple scholarships depends on the individual scheme rules. Check the terms of each scholarship before submitting applications."
+  },
+  {
+    "id": 38,
+    "category": "Scholarships",
+    "question": "What should I do if my scholarship application is rejected?",
+    "variations": ["How can I resolve scholarship rejection?", "My scholarship was declined. What next?", "Can I correct a rejected scholarship application?"],
+    "answer": "Review the rejection reason on the official portal and contact the scholarship authority or college scholarship office to check whether corrections, appeals or reapplication are permitted."
+  },
+  {
+    "id": 39,
+    "category": "Scholarships",
+    "question": "Is a scholarship available for economically weaker students?",
+    "variations": ["Are there financial aid schemes for low-income students?", "Can students from poor families get scholarships?", "Is income-based financial assistance available?"],
+    "answer": "Income-based financial assistance may be available through eligible government or institutional schemes. Students should check the official income limits and application requirements."
+  },
+  {
+    "id": 40,
+    "category": "Scholarships",
+    "question": "Where can I get scholarship information?",
+    "variations": ["Who can guide me about scholarships?", "Where are scholarship notifications published?", "How do I find financial aid details?"],
+    "answer": "Students can obtain verified scholarship information from the official college scholarship office, government scholarship portals and the respective scheme notifications."
+  },
+
+  {
+    "id": 41,
+    "category": "Examinations",
+    "question": "How can I check the examination timetable?",
+    "variations": ["When are my exams scheduled?", "Where can I download the exam schedule?", "How do I know my examination dates?"],
+    "answer": "Students can check the examination timetable through the official examination portal, department notice board or institutional announcements."
+  },
+  {
+    "id": 42,
+    "category": "Examinations",
+    "question": "How can I download my hall ticket?",
+    "variations": ["Where can I get my exam admit card?", "How do I obtain my examination ticket?", "How can I print my hall pass?"],
+    "answer": "Students should download their hall tickets through the official examination portal using the required login credentials, if online hall ticket access is provided."
+  },
+  {
+    "id": 43,
+    "category": "Examinations",
+    "question": "What should I do if I lose my hall ticket?",
+    "variations": ["I misplaced my admit card. What should I do?", "Can I get another exam hall ticket?", "How do I replace a lost hall pass?"],
+    "answer": "Contact the examination office immediately and follow its instructions for obtaining a replacement hall ticket or permitted alternative document."
+  },
+  {
+    "id": 44,
+    "category": "Examinations",
+    "question": "How can I check my examination results?",
+    "variations": ["Where can I see my exam marks?", "How do I access my semester results?", "When will examination results be published?"],
+    "answer": "Students can check examination results through the official result portal or examination department after the results are published."
+  },
+  {
+    "id": 45,
+    "category": "Examinations",
+    "question": "How can I apply for revaluation?",
+    "variations": ["Can I request rechecking of my answer sheet?", "What is the process for marks revaluation?", "How do I apply for paper reassessment?"],
+    "answer": "Students should submit a revaluation or answer-script scrutiny request through the examination office within the announced application period and follow the prescribed fee and procedure."
+  },
+  {
+    "id": 46,
+    "category": "Examinations",
+    "question": "What happens if I fail an examination?",
+    "variations": ["What if I get a backlog?", "Can I write a failed subject again?", "How do I clear a supplementary examination?"],
+    "answer": "Students should check the institution's supplementary or backlog examination rules and register for the relevant examination according to the published schedule."
+  },
+  {
+    "id": 47,
+    "category": "Examinations",
+    "question": "How can I apply for a supplementary examination?",
+    "variations": ["Where can I register for a backlog exam?", "How do I write a supplementary paper?", "What is the arrear examination application process?"],
+    "answer": "Eligible students should register through the examination portal or office within the announced supplementary examination application period."
+  },
+  {
+    "id": 48,
+    "category": "Examinations",
+    "question": "What are the examination rules?",
+    "variations": ["What regulations should I follow during exams?", "Tell me the exam hall instructions.", "What is allowed inside the examination hall?"],
+    "answer": "Students must follow the examination instructions published by the institution, including hall ticket requirements, permitted materials, reporting time and examination conduct rules."
+  },
+  {
+    "id": 49,
+    "category": "Examinations",
+    "question": "How can I get my marksheet?",
+    "variations": ["Where can I collect my semester marksheet?", "How do I download my exam scorecard?", "Can I obtain my result certificate?"],
+    "answer": "Students can download or collect their marksheets through the official examination portal or examination office, depending on institutional procedures."
+  },
+  {
+    "id": 50,
+    "category": "Examinations",
+    "question": "Who should I contact for examination-related problems?",
+    "variations": ["Where can I report an exam issue?", "How do I contact the examination department?", "Who handles examination queries?"],
+    "answer": "Students should contact the examination office or examination controller through the official contact channels provided by the institution."
+  },
+
+  {
+    "id": 51,
+    "category": "Campus Facilities",
+    "question": "Does the college have a library?",
+    "variations": ["Are library facilities available?", "Can students borrow books?", "Where can I study on campus?"],
+    "answer": "Students should check the college library information or contact the library staff for details about available resources, membership and access."
+  },
+  {
+    "id": 52,
+    "category": "Campus Facilities",
+    "question": "Is hostel accommodation available?",
+    "variations": ["Does the college provide hostel facilities?", "Can I stay in a college hostel?", "Are residential facilities provided?"],
+    "answer": "Hostel availability, accommodation types and eligibility depend on the institution. Contact the hostel administration for current details."
+  },
+  {
+    "id": 53,
+    "category": "Campus Facilities",
+    "question": "Is transportation available for students?",
+    "variations": ["Does the college provide bus services?", "Are college buses available?", "How can I use campus transport?"],
+    "answer": "Students should contact the transport department to check available routes, schedules, eligibility and applicable transportation charges."
+  },
+  {
+    "id": 54,
+    "category": "Campus Facilities",
+    "question": "Does the college provide Wi-Fi access?",
+    "variations": ["Is internet available on campus?", "Can students connect to college Wi-Fi?", "Are wireless internet facilities provided?"],
+    "answer": "Students can contact the campus IT support team to confirm Wi-Fi availability, access permissions and connection instructions."
+  },
+  {
+    "id": 55,
+    "category": "Campus Facilities",
+    "question": "Are sports facilities available?",
+    "variations": ["Can students play sports on campus?", "Does the college have a playground?", "What sports facilities are provided?"],
+    "answer": "Students should contact the physical education department to learn about available sports facilities, activities and participation procedures."
+  },
+  {
+    "id": 56,
+    "category": "Campus Facilities",
+    "question": "Is there a medical facility on campus?",
+    "variations": ["Does the college have a first aid center?", "Where can I get medical assistance?", "Is healthcare available at college?"],
+    "answer": "Contact the campus administration to confirm available first-aid, medical support and emergency assistance arrangements."
+  },
+  {
+    "id": 57,
+    "category": "Campus Facilities",
+    "question": "Is there a canteen in the college?",
+    "variations": ["Can students get food on campus?", "Are cafeteria facilities available?", "Where can I buy food in college?"],
+    "answer": "Students can check with campus administration for information about food services, canteen facilities and operating arrangements."
+  },
+  {
+    "id": 58,
+    "category": "Campus Facilities",
+    "question": "Is parking available on campus?",
+    "variations": ["Can I park my vehicle in college?", "Does the campus have a parking area?", "Where can students park their bikes?"],
+    "answer": "Students should contact campus administration or security to check parking availability, vehicle registration requirements and parking rules."
+  },
+  {
+    "id": 59,
+    "category": "Campus Facilities",
+    "question": "How can I report a campus maintenance problem?",
+    "variations": ["Where can I complain about a facility issue?", "How do I report broken equipment?", "Who handles campus maintenance complaints?"],
+    "answer": "Students can report maintenance problems to the campus administration or facilities management department through the official complaint procedure."
+  },
+  {
+    "id": 60,
+    "category": "Campus Facilities",
+    "question": "How can I contact the college administration?",
+    "variations": ["Where can I find the college office?", "How do I reach the administrative department?", "Who handles general college enquiries?"],
+    "answer": "Students can contact the college administration through the official website, administrative office or published institutional contact details."
+  }
+]

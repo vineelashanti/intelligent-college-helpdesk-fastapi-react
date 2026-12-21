@@ -1,16 +1,33 @@
 
+# Python virtual environments
 venv/
 .venv/
+env/
 
+# Python cache
 __pycache__/
 *.py[cod]
-*.pyo
+.pytest_cache/
 
+# Node dependencies
+node_modules/
+
+# React build output
+dist/
+build/
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+
+# Streamlit cache
 .streamlit/secrets.toml
 
-.pytest_cache/
+# Editor and operating system files
 .vscode/
-
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log

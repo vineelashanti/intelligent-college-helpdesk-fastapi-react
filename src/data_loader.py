@@ -45,8 +45,7 @@ def load_knowledge_base():
     seen_ids = set()
     
     for index, item in enumerate(knowledge_base):
-
-        # Each record must be a dictionary
+        
         if not isinstance(item, dict):
             raise ValueError(
                 f"Record at position {index} must be an object."
